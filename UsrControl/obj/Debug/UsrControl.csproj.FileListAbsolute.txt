@@ -1,0 +1,119 @@
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\UsrControl.exe.config
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\UsrControl.exe
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\UsrControl.pdb
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.csproj.AssemblyReference.cache
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.Properties.Resources.resources
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.csproj.GenerateResource.cache
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.csproj.CoreCompileInputs.cache
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.exe
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.pdb
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.exe.config
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.Form1.resources
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.UCAddStudent.resources
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.UClogin.resources
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.UCEdit.resources
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.UCSearch.resources
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.UCViewStd.resources
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.test.resources
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.UCLogin1.resources
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.Design.resources
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.UCLgn.resources
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\Google.Protobuf.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\MySql.Data.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\System.Buffers.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\System.IO.Pipelines.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\System.Memory.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\ZstdSharp.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\Google.Protobuf.pdb
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\Google.Protobuf.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\MySql.Data.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\System.Buffers.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\System.IO.Pipelines.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\System.Memory.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.csproj.Up2Date
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\MySqlConnector.dll
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\bin\Debug\MySqlConnector.xml
+C:\Users\ANUJ_PC\source\repos\UsrControl\UsrControl\obj\Debug\UsrControl.UCDisplay.resources
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\UsrControl.exe.config
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\UsrControl.exe
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\UsrControl.pdb
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\Google.Protobuf.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\MySql.Data.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\MySqlConnector.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\System.Buffers.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\System.Memory.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\ZstdSharp.dll
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\Google.Protobuf.pdb
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\Google.Protobuf.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\MySql.Data.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\MySqlConnector.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\System.Buffers.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\System.Memory.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.csproj.AssemblyReference.cache
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.Design.resources
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.Form1.resources
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.Properties.Resources.resources
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.test.resources
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.UCAddStudent.resources
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.UCDisplay.resources
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.UCEdit.resources
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.UCLgn.resources
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.UClogin.resources
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.UCLogin1.resources
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.UCSearch.resources
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.UCViewStd.resources
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.csproj.GenerateResource.cache
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.csproj.CoreCompileInputs.cache
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.csproj.Up2Date
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.exe
+C:\Users\Sharma Shalabh\Desktop\Assignment\UsrControl\UsrControl\obj\Debug\UsrControl.pdb
